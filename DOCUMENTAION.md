@@ -1,0 +1,2 @@
+# DAY 1 - The Structuring Phase
+    I started by making the prototype for the website, i used tools like Figma, GIMP for photo editing. I have now structured the website using HTML/CSS, i also begin by lay outing all the photos for the landing Page, and how it will look.
