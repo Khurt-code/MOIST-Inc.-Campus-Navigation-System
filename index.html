@@ -33,10 +33,14 @@
   </div>
   <div class="welcome-section-container">
     <div class="welcome-section">
-      <h2>Welcome to MOIST Inc. Campus Navigation System</h2>
-      <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima ipsam labore eum ipsum necessitatibus officiis, dolor eos porro ullam quasi alias nulla laboriosam nihil aliquam cumque id tempora doloremque ea!</p>
+      <div class="welcome-text">
+        <h2>Welcome to MOIST Inc. Campus Navigation System</h2>
+        <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Minima ipsam labore eum ipsum necessitatibus officiis, dolor eos porro ullam quasi alias nulla laboriosam nihil aliquam cumque id tempora doloremque ea!</p>
+      </div>
       <div class="overview-img-container">
-        <img src="images/NOimg.png" alt="No image">
+        <button class="carousel-btn left" onclick="changeSlide(-1)">&#10094;</button>
+        <img id="carouselImg" src="images/NOimg.png" alt="No image">
+        <button class="carousel-btn right" onclick="changeSlide(1)">&#10095;</button>
       </div>
     </div>
   </div>
